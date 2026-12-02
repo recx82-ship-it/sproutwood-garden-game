@@ -1,3 +1,6 @@
+// Sproutwood hand-in: gathers this garden of four seasons for the make.fun judges.
+// It copies game/ and screenshots/ from beside this file into /output, then writes the
+// dossier.json summary there via buildDossier so the judges can read it.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
